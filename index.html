@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chụp hình mỗi ngày</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>📸 Chụp hình mỗi ngày một lần</h1>
+      <p id="status" class="status" aria-live="polite"></p>
+
+      <section class="camera-card">
+        <video id="video" autoplay playsinline muted></video>
+        <canvas id="canvas" width="720" height="540" hidden></canvas>
+      </section>
+
+      <div class="actions">
+        <button id="captureBtn" type="button">Chụp hôm nay</button>
+        <button id="resetBtn" type="button" class="secondary">Đặt lại (demo)</button>
+      </div>
+
+      <section class="result" id="resultSection" hidden>
+        <h2>Ảnh hôm nay</h2>
+        <img id="photo" alt="Ảnh đã chụp trong ngày" />
+        <a id="downloadLink" download="daily-photo.jpg">Tải ảnh xuống</a>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
